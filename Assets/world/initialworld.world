@@ -1,0 +1,20 @@
+{
+    "maps": [
+        {
+            "fileName": "../Assets/RafaelMatos/ERW-Grass Land V1.5.1/TiledMap Editor/pre.tmx",
+            "height": 3584,
+            "width": 3072,
+            "x": -640,
+            "y": -3296
+        },
+        {
+            "fileName": "../Assets/RafaelMatos/ERW-Sea Adventures-GL2 Expansion-V1.4.1/TiledMap Editor/sample map.tmx",
+            "height": 1280,
+            "width": 1920,
+            "x": -320,
+            "y": -128
+        }
+    ],
+    "onlyShowAdjacentMaps": false,
+    "type": "world"
+}

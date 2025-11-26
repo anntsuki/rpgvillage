@@ -1,0 +1,43 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+  <ui:VisualElement name="Root" style="flex-grow:1; flex-direction:row; background-color: rgb(49,49,49);">
+    <!-- 左侧：列表 + 工具条 -->
+    <ui:VisualElement name="ItemList" style="width:32%; min-width:280px; flex-direction:column; padding-left:6px; padding-right:6px;">
+      <ui:VisualElement name="Header" style="flex-direction:row; justify-content:space-between; align-items:center; margin-top:6px;">
+        <ui:Label text="Items" style="font-size:18px; color:white;"/>
+        <ui:Button text="＋" name="AddButton" style="height:22px; background-color: rgba(0,0,0,0.25); color:white;"/>
+      </ui:VisualElement>
+
+      <!-- 工具条：子类下拉 + 名称 + 创建 -->
+      <ui:VisualElement name="AddToolbar" style="flex-direction:row; gap:6px; margin-top:6px;">
+        <ui:VisualElement name="TypeDropdownHost" style="flex-grow:1; height:22px;"/>
+        <ui:TextField name="NewItemName" value="New Item" style="flex-grow:1; height:22px;"/>
+        <ui:Button name="CreateBtn" text="Create" style="height:22px;"/>
+      </ui:VisualElement>
+
+      <!-- 搜索 -->
+      <ui:VisualElement name="SearchBar" style="flex-direction:row; gap:6px; margin-top:6px;">
+        <ui:TextField name="SearchField" value="" style="flex-grow:1; height:22px;" />
+        <ui:Button name="ClearSearchBtn" text="Clear" style="height:22px;"/>
+      </ui:VisualElement>
+
+      <!-- 列表 -->
+      <ui:ListView name="ListView" show-foldout-header="false" reorderable="false" show-border="true" style="flex-grow:1; margin-top:6px;"/>
+    </ui:VisualElement>
+
+    <!-- 右侧：详情 -->
+    <ui:VisualElement name="RightPane" style="flex-grow:1; flex-direction:column; padding:6px;">
+      <ui:VisualElement name="Header" style="flex-direction:row; justify-content:space-between; align-items:center;">
+        <ui:Label text="Details" style="font-size:18px; color:white;"/>
+        <ui:Button text="Delete" name="DeleteButton" style="height:22px; background-color: rgba(0,0,0,0.25); color:white;"/>
+      </ui:VisualElement>
+
+      <ui:ScrollView name="ItemDetails" style="flex-grow:1; margin-top:6px;">
+        <ui:Label name="SelectedType" text="(No Selection)" style="color:#ddd; margin-left:4px; margin-bottom:4px;"/>
+        <!-- 预览图（脚本用 IconPreview） -->
+        <ui:VisualElement name="IconPreview" style="width:84px; height:84px; margin:4px; border-left-width:1px; border-right-width:1px; border-top-width:1px; border-bottom-width:1px; border-left-color:#222; border-right-color:#222; border-top-color:#222; border-bottom-color:#222; -unity-background-scale-mode: scale-to-fit;"/>
+        <!-- 子类 Inspector 容器（脚本会把 activeItem 的 Inspector 塞进来） -->
+        <ui:VisualElement name="SubInspector" style="flex-grow:1; margin:4px; padding:6px; border-left-width:1px; border-right-width:1px; border-top-width:1px; border-bottom-width:1px; border-left-color:#222; border-right-color:#222; border-top-color:#222; border-bottom-color:#222;"/>
+      </ui:ScrollView>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

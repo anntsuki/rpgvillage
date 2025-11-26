@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fd641390bad9e848ba3a695e5adfaa2, type: 3}
+  m_Name: PlayerBag
+  m_EditorClassIdentifier: 
+  itemList:
+  - ItemDetailso: {fileID: 11400000, guid: 3eb4fa731cef5a8468711a780fb205f9, type: 2}
+    amount: 1
+    quality: 0
+  - ItemDetailso: {fileID: 11400000, guid: dbdcfb838051e6540bb06eb8749408ba, type: 2}
+    amount: 1
+    quality: 0
+  - ItemDetailso: {fileID: 11400000, guid: 5afe6647295809142b015f85004b5270, type: 2}
+    amount: 1
+    quality: 0
+  - ItemDetailso: {fileID: 11400000, guid: 1c986e0623661d74e8124e1a2a531fa7, type: 2}
+    amount: 1
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0
+  - ItemDetailso: {fileID: 0}
+    amount: 0
+    quality: 0

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e5be958d4e10a644aa2fefaf65c76c3, type: 3}
+  m_Name: Tree
+  m_EditorClassIdentifier: 
+  locKeyName: "\u6811"
+  allowedKinds: 00000000
+  maxHp: 5
+  deathReplacePrefab: {fileID: 6637806428405300414, guid: 45838cc90f9a7614394939e4b25427d6,
+    type: 3}
+  drops:
+  - {item: {fileID: 11400000, guid: 73a5f9ddf6c252740a4052047e7b7cab, type: 2}, amount: {x: 0,
+      y: 8}, chance: 1}
+  actions: []
